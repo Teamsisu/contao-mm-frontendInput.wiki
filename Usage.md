@@ -1,5 +1,5 @@
 To use this extension you had to create an own module with an content element.
-Currently only existing MetaModel Items are tested, we do not know if this extension work new/empty MetaModel Items, if you got any information's about that please create a ticket.
+Currently only existing MetaModel Items are tested, we do not know if this extension work with new/empty MetaModel Items, if you got any information's about that please create a ticket.
 
 
 ### tl_content.php
