@@ -6,15 +6,16 @@ Currently only existing MetaModel Items are tested, we do not know if this exten
 
 Use the existing mmfi palette to enhance your own content element
 
-`
+```php
 $GLOBALS['TL_DCA']['tl_content']['palettes']['myContentElement'] = '{type_legend},type;'.$GLOBALS['TL_DCA']['tl_content']['palettes']['mmfi'];
-`
+```
 
 
 ### MyContentElementClass
 
 This is my personal CTE compile function which creates the form, bind an existing item and save it if the form is valid
-`
+
+```php
     /**
      * Compile the current element
      */
@@ -88,6 +89,6 @@ This is my personal CTE compile function which creates the form, bind an existin
         $this->Template->Form = $objForm;
 
     }
-`
+```
 
 That's it.
