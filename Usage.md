@@ -92,3 +92,12 @@ This is my personal CTE compile function which creates the form, bind an existin
 ```
 
 That's it.
+
+
+
+### Tested fields
+* Text
+* Select
+* File
+* Tags
+* Url
