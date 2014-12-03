@@ -49,6 +49,8 @@ This is my personal CTE compile function which creates the form, bind an existin
             $inputMaskProvider->setItem($mmItem);
         }
 
+        $inputMaskProvider->parseFields();
+
         /**
          * Instantiate Haste Form
          */
