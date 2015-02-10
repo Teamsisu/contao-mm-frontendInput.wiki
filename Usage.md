@@ -96,6 +96,9 @@ This is my personal CTE compile function which creates the form, bind an existin
 That's it.
 
 
+### Here is an Template example
+https://gist.github.com/MrTool/9567c0cd6f0ac663e96a
+
 
 ### Tested fields
 * Text
