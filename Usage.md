@@ -87,6 +87,7 @@ This is my personal CTE compile function which creates the form, bind an existin
          * Alternatively, you can pass it to any other object
          */
         $objForm = new \stdClass();
+        $hasteForm->setNoValidate($this->mmfi_noHtmlValidation);
         $hasteForm->addToObject($objForm);
         $this->Template->Form = $objForm;
 
